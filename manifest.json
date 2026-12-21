@@ -1,0 +1,8 @@
+{
+  "name": "Сердечко для зайчика",
+  "short_name": "Сердечко",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffc0cb",
+  "theme_color": "#ff69b4"
+}
